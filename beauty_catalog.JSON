@@ -1,0 +1,361 @@
+{
+  "api_version": "1.0",
+  "last_updated": "2024-12-23",
+  "status": "success",
+  "total_products": 15,
+  "categories": [
+    "Makeup Brushes",
+    "Face Makeup",
+    "Eye Makeup",
+    "Lip Makeup",
+    "Tools"
+  ],
+  "products": [
+    {
+      "id": 1,
+      "sku": "MUB-001",
+      "name": "Professional Makeup Brush Set",
+      "category": "Makeup Brushes",
+      "price": 299000,
+      "currency": "IDR",
+      "description": "Set 12 kuas makeup profesional dengan bulu sintetis premium",
+      "stock": 45,
+      "rating": 4.8,
+      "reviews_count": 234,
+      "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=500&q=80",
+        "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=800&q=80"
+      ],
+      "features": [
+        "12 pieces",
+        "Synthetic bristles",
+        "Travel case included"
+      ],
+      "brand": "BeautyPro",
+      "in_stock": true
+    },
+    {
+      "id": 2,
+      "sku": "MUB-002",
+      "name": "Foundation Brush",
+      "category": "Makeup Brushes",
+      "price": 85000,
+      "currency": "IDR",
+      "description": "Kuas foundation untuk hasil aplikasi yang flawless",
+      "stock": 120,
+      "rating": 4.7,
+      "reviews_count": 189,
+      "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=500&q=80"
+      ],
+      "features": [
+        "Dense bristles",
+        "Ergonomic handle",
+        "Easy to clean"
+      ],
+      "brand": "BeautyPro",
+      "in_stock": true
+    },
+    {
+      "id": 3,
+      "sku": "TLS-001",
+      "name": "Beauty Blender Sponge",
+      "category": "Tools",
+      "price": 75000,
+      "currency": "IDR",
+      "description": "Spons makeup untuk blending foundation dan concealer",
+      "stock": 200,
+      "rating": 4.9,
+      "reviews_count": 456,
+      "image": "https://images.unsplash.com/photo-1596704017254-9b121068fb31?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1596704017254-9b121068fb31?w=500&q=80"
+      ],
+      "features": [
+        "Latex-free",
+        "Reusable",
+        "Perfect for liquid makeup"
+      ],
+      "brand": "BlendBeauty",
+      "in_stock": true
+    },
+    {
+      "id": 4,
+      "sku": "EYE-001",
+      "name": "Eyeshadow Palette",
+      "category": "Eye Makeup",
+      "price": 185000,
+      "currency": "IDR",
+      "description": "Palet eyeshadow 18 warna dengan finish matte dan shimmer",
+      "stock": 80,
+      "rating": 4.6,
+      "reviews_count": 312,
+      "image": "https://images.unsplash.com/photo-1583241800698-b7b650615903?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1583241800698-b7b650615903?w=500&q=80"
+      ],
+      "features": [
+        "18 shades",
+        "Highly pigmented",
+        "Long-lasting"
+      ],
+      "brand": "ColorMagic",
+      "in_stock": true
+    },
+    {
+      "id": 5,
+      "sku": "EYE-002",
+      "name": "Liquid Eyeliner",
+      "category": "Eye Makeup",
+      "price": 65000,
+      "currency": "IDR",
+      "description": "Eyeliner cair dengan aplikator precision tip",
+      "stock": 150,
+      "rating": 4.5,
+      "reviews_count": 267,
+      "image": "https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1631214524020-7e18db9a8f92?w=500&q=80"
+      ],
+      "features": [
+        "Waterproof",
+        "Smudge-proof",
+        "Precision tip"
+      ],
+      "brand": "LinePerfect",
+      "in_stock": true
+    },
+    {
+      "id": 6,
+      "sku": "EYE-003",
+      "name": "Mascara Volume",
+      "category": "Eye Makeup",
+      "price": 95000,
+      "currency": "IDR",
+      "description": "Maskara untuk volume dan panjang maksimal",
+      "stock": 100,
+      "rating": 4.7,
+      "reviews_count": 198,
+      "image": "https://images.unsplash.com/photo-1587628736251-e3c2d4e4b0ef?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1587628736251-e3c2d4e4b0ef?w=500&q=80"
+      ],
+      "features": [
+        "Volumizing",
+        "Lengthening",
+        "No clumping"
+      ],
+      "brand": "LashMax",
+      "in_stock": true
+    },
+    {
+      "id": 7,
+      "sku": "LIP-001",
+      "name": "Matte Lipstick Set",
+      "category": "Lip Makeup",
+      "price": 145000,
+      "currency": "IDR",
+      "description": "Set 5 lipstik matte dengan warna nude hingga bold",
+      "stock": 90,
+      "rating": 4.8,
+      "reviews_count": 342,
+      "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=500&q=80"
+      ],
+      "features": [
+        "5 shades",
+        "Long-lasting",
+        "Non-drying formula"
+      ],
+      "brand": "LipLuxe",
+      "in_stock": true
+    },
+    {
+      "id": 8,
+      "sku": "LIP-002",
+      "name": "Lip Gloss",
+      "category": "Lip Makeup",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Lip gloss dengan shine maksimal dan formula non-sticky",
+      "stock": 180,
+      "rating": 4.4,
+      "reviews_count": 156,
+      "image": "https://images.unsplash.com/photo-1617897903246-719242758050?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1617897903246-719242758050?w=500&q=80"
+      ],
+      "features": [
+        "High shine",
+        "Non-sticky",
+        "Moisturizing"
+      ],
+      "brand": "GlossyLips",
+      "in_stock": true
+    },
+    {
+      "id": 9,
+      "sku": "FAC-001",
+      "name": "Cushion Foundation",
+      "category": "Face Makeup",
+      "price": 195000,
+      "currency": "IDR",
+      "description": "Foundation cushion dengan SPF 50+ untuk hasil natural",
+      "stock": 70,
+      "rating": 4.9,
+      "reviews_count": 421,
+      "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500&q=80"
+      ],
+      "features": [
+        "SPF 50+",
+        "Natural finish",
+        "Buildable coverage"
+      ],
+      "brand": "FlawlessFace",
+      "in_stock": true
+    },
+    {
+      "id": 10,
+      "sku": "FAC-002",
+      "name": "Concealer Palette",
+      "category": "Face Makeup",
+      "price": 125000,
+      "currency": "IDR",
+      "description": "Palet concealer 6 shade untuk color correction",
+      "stock": 95,
+      "rating": 4.6,
+      "reviews_count": 213,
+      "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&q=80"
+      ],
+      "features": [
+        "6 shades",
+        "Full coverage",
+        "Color correcting"
+      ],
+      "brand": "CoverPerfect",
+      "in_stock": true
+    },
+    {
+      "id": 11,
+      "sku": "FAC-003",
+      "name": "Setting Powder",
+      "category": "Face Makeup",
+      "price": 135000,
+      "currency": "IDR",
+      "description": "Bedak tabur untuk set makeup tahan lama",
+      "stock": 110,
+      "rating": 4.7,
+      "reviews_count": 287,
+      "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=500&q=80"
+      ],
+      "features": [
+        "Translucent",
+        "Oil-control",
+        "Blur effect"
+      ],
+      "brand": "SetForever",
+      "in_stock": true
+    },
+    {
+      "id": 12,
+      "sku": "EYE-004",
+      "name": "Eyebrow Pencil",
+      "category": "Eye Makeup",
+      "price": 45000,
+      "currency": "IDR",
+      "description": "Pensil alis dengan spoolie brush",
+      "stock": 160,
+      "rating": 4.5,
+      "reviews_count": 178,
+      "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&q=80"
+      ],
+      "features": [
+        "Waterproof",
+        "Natural look",
+        "Built-in spoolie"
+      ],
+      "brand": "BrowMaster",
+      "in_stock": true
+    },
+    {
+      "id": 13,
+      "sku": "TLS-002",
+      "name": "Makeup Organizer",
+      "category": "Tools",
+      "price": 175000,
+      "currency": "IDR",
+      "description": "Organizer akrilik untuk menyimpan makeup",
+      "stock": 55,
+      "rating": 4.8,
+      "reviews_count": 134,
+      "image": "https://images.unsplash.com/photo-1610186594416-2c7c0131e35d?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1610186594416-2c7c0131e35d?w=500&q=80"
+      ],
+      "features": [
+        "Acrylic material",
+        "Multiple compartments",
+        "Easy to clean"
+      ],
+      "brand": "OrganizerPro",
+      "in_stock": true
+    },
+    {
+      "id": 14,
+      "sku": "TLS-003",
+      "name": "LED Makeup Mirror",
+      "category": "Tools",
+      "price": 285000,
+      "currency": "IDR",
+      "description": "Cermin makeup dengan lampu LED dan 3 mode pencahayaan",
+      "stock": 40,
+      "rating": 4.9,
+      "reviews_count": 298,
+      "image": "https://images.unsplash.com/photo-1605408499391-6368c628ef42?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1605408499391-6368c628ef42?w=500&q=80"
+      ],
+      "features": [
+        "LED lights",
+        "3 light modes",
+        "360° rotation"
+      ],
+      "brand": "MirrorGlow",
+      "in_stock": true
+    },
+    {
+      "id": 15,
+      "sku": "TLS-004",
+      "name": "Eyelash Curler",
+      "category": "Tools",
+      "price": 55000,
+      "currency": "IDR",
+      "description": "Pelentik bulu mata dengan desain ergonomis",
+      "stock": 130,
+      "rating": 4.6,
+      "reviews_count": 167,
+      "image": "https://images.unsplash.com/photo-1627482726163-4bb0fb90daea?w=500&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1627482726163-4bb0fb90daea?w=500&q=80"
+      ],
+      "features": [
+        "Ergonomic design",
+        "Silicone pad",
+        "Durable"
+      ],
+      "brand": "LashCurl",
+      "in_stock": true
+    }
+  ]
+}
